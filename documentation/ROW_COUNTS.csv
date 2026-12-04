@@ -1,0 +1,11 @@
+file,row_count,columns
+customers.csv,50020,9
+products.csv,2010,15
+orders.csv,200025,8
+order_items.csv,360263,10
+payments.csv,200012,7
+shipping.csv,200000,10
+returns.csv,28000,8
+inventory.csv,24000,7
+stores.csv,72,7
+marketing_campaigns.csv,60,8

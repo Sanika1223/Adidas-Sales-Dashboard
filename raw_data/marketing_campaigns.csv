@@ -1,0 +1,61 @@
+campaign_id,campaign_name,campaign_type,start_date,end_date,target_category,discount_percentage,campaign_budget
+M001,New Year Kickoff 2021,Performance,2021-01-05,2021-01-12,Basketball Shoes,30,4729238
+M002,End of Season Sale 2021,Seasonal,2021-02-12,2021-03-07,Running Shoes,20,3342641
+M003,Independence Day Active 2021,Seasonal,2021-03-11,2021-04-04,Football Shoes,30,3988637
+M004,Back to Campus 2021,Performance,2021-06-08,2021-06-18,Lifestyle Sneakers,20,2093946
+M005,Diwali Festive Move 2021,Seasonal,2021-07-13,2021-07-21,Football Shoes,30,744647
+M006,Winter Training 2021,Seasonal,2021-08-08,2021-08-28,Sports Equipment,20,5804641
+M007,Summer Sports 2021,Performance,2021-09-02,2021-09-26,Lifestyle Sneakers,10,2786043
+M008,Football Season 2021,Seasonal,2021-10-16,2021-10-23,Sports Equipment,10,6923367
+M009,Monsoon Miles 2021,Seasonal,2021-11-12,2021-12-04,Basketball Shoes,25,4372867
+M010,Festive Performance 2021,Performance,2021-12-15,2021-12-29,Sports Accessories,25,1470003
+M011,New Year Kickoff 2021,Seasonal,2021-01-18,2021-02-06,Bags & Backpacks,10,4855325
+M012,End of Season Sale 2021,Seasonal,2021-02-11,2021-03-12,Sports Equipment,20,631155
+M013,Independence Day Active 2022,Performance,2022-03-11,2022-04-07,Training & Gym Footwear,15,7509097
+M014,Back to Campus 2022,Seasonal,2022-06-17,2022-07-05,Football Shoes,30,5666845
+M015,Diwali Festive Move 2022,Seasonal,2022-07-09,2022-08-04,Men's Apparel,10,620024
+M016,Winter Training 2022,Performance,2022-08-03,2022-08-14,Basketball Shoes,30,7084400
+M017,Summer Sports 2022,Seasonal,2022-09-12,2022-09-19,Sports Accessories,30,6309822
+M018,Football Season 2022,Seasonal,2022-10-05,2022-10-27,Bags & Backpacks,20,2212841
+M019,Monsoon Miles 2022,Performance,2022-11-04,2022-11-12,Running Shoes,10,1415691
+M020,Festive Performance 2022,Seasonal,2022-12-04,2022-12-22,Running Shoes,30,3693381
+M021,New Year Kickoff 2022,Seasonal,2022-01-14,2022-02-01,Bags & Backpacks,30,3480325
+M022,End of Season Sale 2022,Performance,2022-02-15,2022-02-25,Bags & Backpacks,25,3080518
+M023,Independence Day Active 2022,Seasonal,2022-03-15,2022-04-10,Football Shoes,15,6743529
+M024,Back to Campus 2022,Seasonal,2022-06-10,2022-07-10,Men's Apparel,15,5936192
+M025,Diwali Festive Move 2023,Performance,2023-07-09,2023-07-17,Sports Accessories,20,702728
+M026,Winter Training 2023,Seasonal,2023-08-08,2023-09-04,Women's Apparel,30,4135660
+M027,Summer Sports 2023,Seasonal,2023-09-09,2023-10-05,Women's Apparel,15,3815309
+M028,Football Season 2023,Performance,2023-10-14,2023-10-25,Women's Apparel,20,1463520
+M029,Monsoon Miles 2023,Seasonal,2023-11-18,2023-12-08,Men's Apparel,25,4100616
+M030,Festive Performance 2023,Seasonal,2023-12-14,2023-12-30,Lifestyle Sneakers,30,5454032
+M031,New Year Kickoff 2023,Performance,2023-01-13,2023-01-23,Training & Gym Footwear,30,1275697
+M032,End of Season Sale 2023,Seasonal,2023-02-09,2023-02-24,Training & Gym Footwear,30,2401685
+M033,Independence Day Active 2023,Seasonal,2023-03-14,2023-03-22,Bags & Backpacks,10,7411125
+M034,Back to Campus 2023,Performance,2023-06-10,2023-07-02,Running Shoes,15,3688330
+M035,Diwali Festive Move 2023,Seasonal,2023-07-10,2023-07-22,Bags & Backpacks,20,5005420
+M036,Winter Training 2023,Seasonal,2023-08-15,2023-09-06,Sports Equipment,10,7936845
+M037,Summer Sports 2024,Performance,2024-09-11,2024-10-08,Running Shoes,20,5907515
+M038,Football Season 2024,Seasonal,2024-10-03,2024-10-26,Women's Apparel,15,3154677
+M039,Monsoon Miles 2024,Seasonal,2024-11-11,2024-12-09,Basketball Shoes,10,6815463
+M040,Festive Performance 2024,Performance,2024-12-14,2024-12-31,Lifestyle Sneakers,25,1100956
+M041,New Year Kickoff 2024,Seasonal,2024-01-09,2024-01-16,Running Shoes,10,6261825
+M042,End of Season Sale 2024,Seasonal,2024-02-15,2024-02-27,Women's Apparel,15,1452271
+M043,Independence Day Active 2024,Performance,2024-03-07,2024-03-28,Sports Accessories,25,4240910
+M044,Back to Campus 2024,Seasonal,2024-06-19,2024-07-05,Basketball Shoes,20,7823213
+M045,Diwali Festive Move 2024,Seasonal,2024-07-12,2024-08-02,Basketball Shoes,30,6671902
+M046,Winter Training 2024,Performance,2024-08-06,2024-08-19,Men's Apparel,20,1456328
+M047,Summer Sports 2024,Seasonal,2024-09-14,2024-09-27,Sports Accessories,20,1734225
+M048,Football Season 2024,Seasonal,2024-10-17,2024-10-29,Men's Apparel,20,2257675
+M049,Monsoon Miles 2025,Performance,2025-11-19,2025-12-17,Sports Accessories,15,4697240
+M050,Festive Performance 2025,Seasonal,2025-12-17,2025-12-31,Lifestyle Sneakers,10,2841766
+M051,New Year Kickoff 2025,Seasonal,2025-01-02,2025-01-12,Bags & Backpacks,10,7694726
+M052,End of Season Sale 2025,Performance,2025-02-16,2025-03-01,Running Shoes,15,4602704
+M053,Independence Day Active 2025,Seasonal,2025-03-08,2025-03-27,Football Shoes,25,4873693
+M054,Back to Campus 2025,Seasonal,2025-06-02,2025-06-27,Men's Apparel,10,1990768
+M055,Diwali Festive Move 2025,Performance,2025-07-12,2025-08-08,Sports Equipment,30,863834
+M056,Winter Training 2025,Seasonal,2025-08-01,2025-08-28,Training & Gym Footwear,20,4978700
+M057,Summer Sports 2025,Seasonal,2025-09-12,2025-09-20,Sports Accessories,10,6647314
+M058,Football Season 2025,Performance,2025-10-16,2025-11-06,Lifestyle Sneakers,30,7705209
+M059,Monsoon Miles 2025,Seasonal,2025-11-09,2025-12-03,Sports Accessories,10,2028958
+M060,Festive Performance 2025,Seasonal,2025-12-09,2025-12-27,Men's Apparel,20,3193160

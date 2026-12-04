@@ -1,0 +1,101 @@
+
+==================================================
+ORDERS
+==================================================
+order_id                        str
+customer_id                     str
+order_date                      str
+order_status                    str
+sales_channel                   str
+store_id                        str
+order_value                 float64
+device_type                     str
+invalid_customer_id_flag       bool
+
+==================================================
+ORDER_ITEMS
+==================================================
+order_item_id                       str
+order_id                            str
+product_id                          str
+quantity                          int64
+size                                str
+colour                              str
+original_price                    int64
+discount_percentage             float64
+selling_price                   float64
+line_total                      float64
+selling_price_original          float64
+negative_quantity_flag             bool
+calculated_line_total           float64
+line_total_mismatch_flag           bool
+selling_price_corrected_flag       bool
+
+==================================================
+PAYMENTS
+==================================================
+payment_id                   str
+order_id                     str
+payment_date                 str
+payment_method               str
+order_amount             float64
+amount_paid              float64
+payment_status               str
+overpayment_flag            bool
+refunded_nonzero_flag       bool
+excess_amount            float64
+
+==================================================
+INVENTORY
+==================================================
+inventory_id                    str
+product_id                      str
+warehouse_id                    str
+snapshot_date                   str
+available_units               int64
+reorder_level                 int64
+stock_status                    str
+stock_status_mismatch_flag     bool
+
+==================================================
+MARKETING
+==================================================
+campaign_id              str
+campaign_name            str
+campaign_type            str
+start_date               str
+end_date                 str
+target_category          str
+discount_percentage    int64
+campaign_budget        int64
+
+==================================================
+RETURNS
+==================================================
+return_id                     str
+order_id                      str
+product_id                    str
+order_date                    str
+return_date                   str
+return_reason                 str
+refund_amount             float64
+return_status                 str
+missing_return_id_flag       bool
+
+==================================================
+SHIPPING
+==================================================
+shipment_id                          str
+order_id                             str
+delivery_partner                     str
+warehouse_id                         str
+dispatch_date                        str
+expected_delivery_date               str
+actual_delivery_date                 str
+delivery_days                    float64
+shipping_cost                    float64
+delivery_status                      str
+missing_partner_flag                bool
+actual_delivery_date_original        str
+invalid_delivery_date_flag          bool
+delivery_days_original           float64

@@ -1,0 +1,73 @@
+store_id,store_name,city,state,store_type,opening_date,store_status
+S001,Adidas Bengaluru High-Street Store,Bengaluru,Karnataka,High-Street Store,2019-05-08,Temporarily Closed
+S002,Adidas Delhi Mall Store,Delhi,Delhi,Mall Store,2018-10-11,Open
+S003,Adidas Lucknow High-Street Store,Lucknow,Uttar Pradesh,High-Street Store,2022-12-16,Open
+S004,Adidas Ranchi Flagship,Ranchi,Jharkhand,Flagship,2023-08-14,Open
+S005,Adidas Gurugram Mall Store,Gurugram,Haryana,Mall Store,2021-05-31,Open
+S006,Adidas Raipur High-Street Store,Raipur,Chhattisgarh,High-Street Store,2019-11-29,Open
+S007,Adidas Bhubaneswar Mall Store,Bhubaneswar,Odisha,Mall Store,2017-11-18,Open
+S008,Adidas Chandigarh Outlet Store,Chandigarh,Chandigarh,Outlet Store,2020-08-06,Open
+S009,Adidas Bhubaneswar High-Street Store,Bhubaneswar,Odisha,High-Street Store,2020-06-03,Open
+S010,Adidas Pune High-Street Store,Pune,Maharashtra,High-Street Store,2023-06-06,Open
+S011,Adidas Bhopal High-Street Store,Bhopal,Madhya Pradesh,High-Street Store,2017-11-14,Open
+S012,Adidas Guwahati Outlet Store,Guwahati,Assam,Outlet Store,2021-01-27,Open
+S013,Adidas Chandigarh Mall Store,Chandigarh,Chandigarh,Mall Store,2018-10-20,Open
+S014,Adidas Nagpur Outlet Store,Nagpur,Maharashtra,Outlet Store,2017-06-25,Open
+S015,Adidas Mysuru Mall Store,Mysuru,Karnataka,Mall Store,2023-04-07,Open
+S016,Adidas Ahmedabad High-Street Store,Ahmedabad,Gujarat,High-Street Store,2021-07-04,Open
+S017,Adidas Noida Outlet Store,Noida,Uttar Pradesh,Outlet Store,2019-05-07,Open
+S018,Adidas Bhubaneswar Outlet Store,Bhubaneswar,Odisha,Outlet Store,2023-04-25,Temporarily Closed
+S019,Adidas Warangal High-Street Store,Warangal,Telangana,High-Street Store,2018-10-08,Temporarily Closed
+S020,Adidas Ludhiana Mall Store,Ludhiana,Punjab,Mall Store,2017-04-13,Open
+S021,Adidas Gurugram Mall Store,Gurugram,Haryana,Mall Store,2021-08-31,Open
+S022,Adidas Mysuru Outlet Store,Mysuru,Karnataka,Outlet Store,2021-08-14,Temporarily Closed
+S023,Adidas Jaipur Mall Store,Jaipur,Rajasthan,Mall Store,2023-12-19,Open
+S024,Adidas Raipur Mall Store,Raipur,Chhattisgarh,Mall Store,2025-03-07,Open
+S025,Adidas Hyderabad High-Street Store,Hyderabad,Telangana,High-Street Store,2020-07-28,Temporarily Closed
+S026,Adidas Gurugram Mall Store,Gurugram,Haryana,Mall Store,2019-02-23,Open
+S027,Adidas Bhubaneswar High-Street Store,Bhubaneswar,Odisha,High-Street Store,2023-10-08,Temporarily Closed
+S028,Adidas Kolkata Mall Store,Kolkata,West Bengal,Mall Store,2018-05-18,Open
+S029,Adidas Bhubaneswar Mall Store,Bhubaneswar,Odisha,Mall Store,2019-10-01,Open
+S030,Adidas Kochi High-Street Store,Kochi,Kerala,High-Street Store,2017-09-08,Open
+S031,Adidas Indore Factory Outlet,Indore,Madhya Pradesh,Factory Outlet,2020-08-16,Open
+S032,Adidas Indore Outlet Store,Indore,Madhya Pradesh,Outlet Store,2021-03-09,Open
+S033,Adidas Ludhiana Mall Store,Ludhiana,Punjab,Mall Store,2023-12-22,Open
+S034,Adidas Delhi Mall Store,Delhi,Delhi,Mall Store,2024-08-29,Open
+S035,Adidas Dehradun Mall Store,Dehradun,Uttarakhand,Mall Store,2019-11-25,Open
+S036,Adidas Gurugram High-Street Store,Gurugram,Haryana,High-Street Store,2025-01-01,Open
+S037,Adidas Vijayawada Outlet Store,Vijayawada,Andhra Pradesh,Outlet Store,2022-09-27,Open
+S038,Adidas Ahmedabad Outlet Store,Ahmedabad,Gujarat,Outlet Store,2023-11-05,Open
+S039,Adidas Surat Outlet Store,Surat,Gujarat,Outlet Store,2023-02-18,Temporarily Closed
+S040,Adidas Guwahati High-Street Store,Guwahati,Assam,High-Street Store,2024-01-30,Open
+S041,Adidas Bhopal High-Street Store,Bhopal,Madhya Pradesh,High-Street Store,2019-07-17,Open
+S042,Adidas Mysuru Mall Store,Mysuru,Karnataka,Mall Store,2020-05-14,Temporarily Closed
+S043,Adidas Raipur Outlet Store,Raipur,Chhattisgarh,Outlet Store,2021-12-04,Open
+S044,Adidas Nashik High-Street Store,Nashik,Maharashtra,High-Street Store,2021-07-31,Open
+S045,Adidas Bhopal Outlet Store,Bhopal,Madhya Pradesh,Outlet Store,2017-01-14,Open
+S046,Adidas Visakhapatnam Mall Store,Visakhapatnam,Andhra Pradesh,Mall Store,2018-12-22,Open
+S047,Adidas Chennai Mall Store,Chennai,Tamil Nadu,Mall Store,2021-09-11,Temporarily Closed
+S048,Adidas New Delhi Mall Store,New Delhi,Delhi,Mall Store,2017-05-12,Temporarily Closed
+S049,Adidas Visakhapatnam Factory Outlet,Visakhapatnam,Andhra Pradesh,Factory Outlet,2017-10-09,Open
+S050,Adidas Gurugram High-Street Store,Gurugram,Haryana,High-Street Store,2022-01-30,Open
+S051,Adidas Vijayawada Mall Store,Vijayawada,Andhra Pradesh,Mall Store,2020-10-09,Open
+S052,Adidas Thiruvananthapuram Flagship,Thiruvananthapuram,Kerala,Flagship,2017-01-07,Temporarily Closed
+S053,Adidas New Delhi Factory Outlet,New Delhi,Delhi,Factory Outlet,2017-02-21,Open
+S054,Adidas Thiruvananthapuram High-Street Store,Thiruvananthapuram,Kerala,High-Street Store,2020-01-16,Temporarily Closed
+S055,Adidas Thiruvananthapuram Mall Store,Thiruvananthapuram,Kerala,Mall Store,2020-04-04,Open
+S056,Adidas Chandigarh Mall Store,Chandigarh,Chandigarh,Mall Store,2021-10-30,Open
+S057,Adidas Guwahati Mall Store,Guwahati,Assam,Mall Store,2024-01-21,Open
+S058,Adidas Coimbatore High-Street Store,Coimbatore,Tamil Nadu,High-Street Store,2018-06-30,Open
+S059,Adidas New Delhi Mall Store,New Delhi,Delhi,Mall Store,2023-03-11,Open
+S060,Adidas Kochi Mall Store,Kochi,Kerala,Mall Store,2020-03-03,Open
+S061,Adidas Amritsar Mall Store,Amritsar,Punjab,Mall Store,2022-08-14,Open
+S062,Adidas Guwahati Mall Store,Guwahati,Assam,Mall Store,2025-02-05,Open
+S063,Adidas Mumbai Outlet Store,Mumbai,Maharashtra,Outlet Store,2022-08-19,Open
+S064,Adidas Chandigarh Mall Store,Chandigarh,Chandigarh,Mall Store,2021-10-03,Open
+S065,Adidas Nashik High-Street Store,Nashik,Maharashtra,High-Street Store,2017-07-08,Open
+S066,Adidas Ahmedabad High-Street Store,Ahmedabad,Gujarat,High-Street Store,2021-08-24,Open
+S067,Adidas Visakhapatnam Mall Store,Visakhapatnam,Andhra Pradesh,Mall Store,2025-02-25,Temporarily Closed
+S068,Adidas Delhi Mall Store,Delhi,Delhi,Mall Store,2021-03-11,Open
+S069,Adidas Gurugram High-Street Store,Gurugram,Haryana,High-Street Store,2019-08-01,Open
+S070,Adidas Mysuru Outlet Store,Mysuru,Karnataka,Outlet Store,2018-11-14,Open
+S071,Adidas Patna Mall Store,Patna,Bihar,Mall Store,2023-12-15,Temporarily Closed
+S072,Adidas Hyderabad High-Street Store,Hyderabad,Telangana,High-Street Store,2022-02-07,Open
