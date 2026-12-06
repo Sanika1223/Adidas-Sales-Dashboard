@@ -1,12 +1,12 @@
-# Adidas Sales Analysis | Python, SQL & Business Analytics
+# Adidas Sales Analysis | Python, SQL, Power BI & Business Analytics
 
 ## Project Overview
 
-This project focuses on analyzing an Adidas-themed retail business dataset to evaluate sales performance, customer behavior, product performance, inventory management, shipping operations, returns, marketing campaigns, and payment transactions.
+This project is an end-to-end retail data analytics project using Adidas-themed sample data. It explores sales performance, customer behavior, product performance, inventory management, shipping operations, returns, marketing campaigns, and payment transactions.
 
-The objective is to transform raw business data into meaningful insights and actionable recommendations using Python, Exploratory Data Analysis (EDA), and PostgreSQL.
+The project transforms raw business data into meaningful insights and interactive visualizations using **Python, Pandas, PostgreSQL, SQL, and Power BI**.
 
-**Note:** This is a portfolio project using Adidas-themed sample data. It is not based on verified internal Adidas corporate records.
+**Note:** This is a portfolio project using Adidas-themed sample data. It does not represent verified internal Adidas corporate records.
 
 ## Business Objectives
 
@@ -18,6 +18,7 @@ The objective is to transform raw business data into meaningful insights and act
 - Identify major product return reasons.
 - Analyze marketing campaign budgets and discount strategies.
 - Examine payment methods and transaction statuses.
+- Build an interactive Power BI dashboard.
 - Develop data-driven business recommendations.
 
 ## Tools & Technologies
@@ -30,9 +31,11 @@ The objective is to transform raw business data into meaningful insights and act
 | Matplotlib | Data visualization |
 | Seaborn | Statistical visualization |
 | Jupyter Notebook | Exploratory Data Analysis |
-| PostgreSQL | SQL business analysis |
-| pgAdmin 4 | Database management |
-| Git & GitHub | Version control |
+| PostgreSQL | Database management and SQL analysis |
+| pgAdmin 4 | Database administration |
+| Power BI | Interactive dashboards and business reporting |
+| DAX | Measures and calculations |
+| Git & GitHub | Version control and project hosting |
 
 ## Dataset Overview
 
@@ -96,9 +99,106 @@ Key SQL concepts used:
 - INNER JOIN and LEFT JOIN
 - Subqueries
 - CASE statements
-- Common table expressions
+- Common Table Expressions (CTEs)
 - Date and time functions
 - Window functions and growth calculations
+
+### 4. Power BI Dashboard Development
+
+Developed an interactive four-page Power BI dashboard to present key business metrics and analytical findings.
+
+**Dashboard Pages:**
+
+#### Page 1 — Executive Overview
+- Overall business performance
+- Revenue and average order value trends
+- Revenue by product category
+- Sales channel performance
+- Top-performing products
+- Regional sales performance
+- Order status distribution
+
+![Executive Overview](Screenshot/Page1.png)
+
+#### Page 2 — Sales & Product Analysis
+- Units sold by product category
+- Top 10 products by units sold
+- Revenue by product collection
+- Revenue by target gender
+- Monthly revenue trends
+- Revenue by product subcategory
+
+![Sales & Product Analysis](Screenshot/Page2.png)
+
+#### Page 3 — Customer Analysis
+- Customer loyalty distribution
+- Customer demographics by gender
+- Customer segment distribution
+- Customer age distribution
+- Revenue by customer segment
+- Customer registration trends
+
+![Customer Analysis](Screenshot/Page3.png)
+
+#### Page 4 — Inventory & Operations
+- Available inventory by product category
+- Inventory stock status distribution
+- Inventory health by product category
+- Shipment status distribution
+- Average delivery time by logistics partner
+
+![Inventory & Operations](Screenshot/Page4.png)
+
+The dashboard includes interactive slicers to explore business performance across relevant categories, customer segments, loyalty tiers, inventory statuses, delivery partners, and shipment statuses.
+
+## 5. Data Modelling & Relationships
+
+Created a relational data model in Power BI by connecting the 10 cleaned datasets to enable cross-table analysis and interactive reporting.
+
+### Data Model Overview
+
+The model contains the following tables:
+
+- Customers
+- Products
+- Stores
+- Orders
+- Order Items
+- Payments
+- Inventory
+- Marketing
+- Returns
+- Shipping
+
+### Relationships Established
+
+Created nine active relationships between the relevant tables:
+
+| Primary Table | Related Table | Relationship |
+|---|---|---|
+| Customers | Orders | One-to-Many |
+| Stores | Orders | One-to-Many |
+| Orders | Order Items | One-to-Many |
+| Products | Order Items | One-to-Many |
+| Orders | Payments | One-to-One |
+| Orders | Shipping | One-to-One |
+| Orders | Returns | One-to-Many |
+| Products | Returns | One-to-Many |
+| Products | Inventory | One-to-Many |
+
+### Modelling Approach
+
+- Established primary key and foreign key relationships between relevant tables.
+- Used one-to-many relationships for customer, product, order, store, inventory, and return analysis.
+- Configured one-to-one relationships for payment and shipping tables.
+- Used appropriate cross-filter directions to support report interactions.
+- Kept the Marketing table disconnected because its target category field does not provide a unique product-level relationship key.
+
+### Power BI Model View
+
+The following screenshot illustrates the relationships and structure of the Power BI data model.
+
+![Power BI Data Model](Screenshot/ModelView.png)
 
 ## Key Business Findings
 
@@ -189,7 +289,15 @@ adidas_sales_analysis/
 ├── sql_analysis/
 │   └── adidas_sales_analysis.sql
 │
-└── README.md
+├── dashboard_screenshots/
+│   ├── executive_overview.png
+│   ├── sales_product_analysis.png
+│   ├── customer_analysis.png
+│   └── inventory_operations.png
+│
+├── Adidas_Sales_Analysis.pbix
+├── README.md
+└── .gitignore
 ```
 
 ## Project Limitations
@@ -202,8 +310,8 @@ adidas_sales_analysis/
 
 ## Conclusion
 
-This project demonstrates an end-to-end data analytics workflow, starting with raw data cleaning and validation, followed by exploratory analysis and SQL-based business investigation.
+This project demonstrates an end-to-end data analytics workflow, starting with raw data cleaning and validation, followed by exploratory data analysis, SQL-based business investigation, and interactive Power BI dashboard development.
 
-By combining Python, data visualization, and PostgreSQL, the project transforms more than one million records into meaningful business findings and practical recommendations.
+By combining Python, Pandas, PostgreSQL, SQL, and Power BI, the project transforms more than one million records into meaningful business findings and practical recommendations.
 
 It demonstrates the application of data analytics techniques to real-world-style retail business problems.
